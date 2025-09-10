@@ -1,0 +1,58 @@
+#include <stdio.h>
+int choice ;
+float add ;
+float muitiply ;
+float subtract ;
+float division ;
+float n1 ,n2 ;
+int main()
+
+{
+    // calaulator
+    printf("\n------Calculator------\n");
+    printf("1.Addition\n2.Subtraction\n3.Multiplication\n4.Division\n5.Exit\n");
+    do{
+        printf("Enter Your Choice : \n") ;
+        scanf("%d",&choice) ;
+        
+        
+        switch (choice)
+        {
+        case 1:
+            printf("Enter n1 and n2 :\n") ;
+            scanf("%f%f",&n1,&n2) ; 
+            printf("Addition is : %f\n",n1+n2) ; 
+            break;
+        case 2 : 
+            printf("Enter n1 and n2 :\n") ;
+            scanf("%f%f",&n1,&n2) ;
+            printf("Subtraction is : %f\n",n1-n2) ;
+            break ;
+        
+        case 3: 
+            printf("Enter n1 and n2 :\n") ;
+            scanf("%f%f",&n1,&n2) ;
+            printf("Multiplication is : %f\n",n1*n2) ;
+            break ;
+        
+        case 4 : 
+            printf("Enter n1 and n2 :\n") ;
+            scanf("%f%f",&n1,&n2) ;
+            printf("Division is : %f\n",n1/n2) ;
+            break ;
+        
+        case 5 :
+          printf("Exiting....\n") ;
+          break ;
+
+         
+        default: 
+        printf("Try Again\n") ;
+            break;
+        }
+    }
+    while(choice!=5) ;
+        printf("Invalid input\n") ;   
+
+    
+}
